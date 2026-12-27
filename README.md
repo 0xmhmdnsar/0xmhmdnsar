@@ -1,97 +1,25 @@
-<!--
-  ============================================================
-  GITHUB PROFILE README — Mohamed Nassar (@0xmhmdnsar)
-  Structure mirrors a full custom profile repo:
-    assets/    every SVG section (banner, about, skills, cards…)
-    scripts/   Python builders that regenerate the assets
-    .github/   daily workflow refreshing stats + contribution art
-  Edit scripts/common.py (PROFILE) and re-run the build_*.py
-  scripts to change your info everywhere.
-  Remaining TODO: point the other project cards at real repos.
-  ============================================================
--->
+# Mohamed Nassar
 
-<div align="center">
+Cybersecurity student in Egypt, focused on penetration testing and network security.
 
-<img src="./assets/banner.svg" alt="Mohamed Nassar (@0xmhmdnsar) — Cybersecurity Student | Aspiring Penetration Tester" width="100%"/>
+I study how systems are attacked and defended — currently through network security, advanced cyber security, and IoT coursework — and I build security tooling and write up what I learn from hands-on labs. I'm also developing **AcademyOS**, a white-label educational platform for teachers and academies.
 
-<img src="./assets/roles.svg" alt="Penetration Testing · Network Security · Web Security · Python · Data Analysis · Linux · CTF & Labs · SaaS Building" width="100%"/>
+### Focus
 
-<a href="https://github.com/0xmhmdnsar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/0xmhmdnssar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:0xmohamednassar@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://mhmdnsar.ethiodeploy.app/"><img src="https://img.shields.io/badge/Portfolio-00FF9C?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
+- Web and network penetration testing
+- Network security and defense
+- Python automation for reconnaissance and reporting
 
-<img src="https://komarev.com/ghpvc/?username=0xmhmdnsar&style=for-the-badge&color=00FF9C&label=PROFILE+VIEWS" alt="Profile views"/>
+### Tools
 
-<img src="./assets/divider.svg" width="100%"/>
+Python · Bash · Linux (Kali) · Burp Suite · Nmap · Wireshark · Metasploit · Git · JavaScript · SQL
 
-<img src="./assets/heading-about.svg" alt="About me" width="100%"/>
+### Selected work
 
-<img src="./assets/about.svg" alt="About Mohamed Nassar — terminal profile" width="100%"/>
+- **[Auto-Recon](https://github.com/0xmhmdnsar/Auto-Recon)** — reconnaissance automation for security testing
+- **[Cryptography](https://github.com/0xmhmdnsar/Cryptography)** — cryptography concepts and implementations
+- **[Portfolio](https://mhmdnsar.ethiodeploy.app/)** — projects, background, and contact
 
-<img src="./assets/divider.svg" width="100%"/>
+### Contact
 
-<img src="./assets/heading-stack.svg" alt="Tech arsenal" width="100%"/>
-
-<img src="./assets/skills.svg" alt="Kali Linux, Burp Suite, Nmap, Wireshark, Metasploit, Python, Bash, Linux, Git, HTML/CSS, JavaScript, SQL" width="100%"/>
-
-<img src="https://skillicons.dev/icons?i=python,linux,bash,js,html,css,mysql,git,github,vscode&perline=10" alt="Tech stack icons"/>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<img src="./assets/heading-work.svg" alt="How I work" width="100%"/>
-
-<img src="./assets/coder.svg" alt="Engineer at work — recon in the lab at night" width="100%"/>
-
-<img src="./assets/pipeline.svg" alt="Recon → Enumerate → Exploit → Report → Fix & Learn" width="100%"/>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<img src="./assets/heading-projects.svg" alt="Featured projects" width="100%"/>
-
-<!-- TODO: point each card at the real repository when it exists -->
-<a href="https://github.com/0xmhmdnsar"><img src="./assets/card-academyos.svg" alt="AcademyOS" width="32%"/></a>
-<a href="https://github.com/0xmhmdnsar"><img src="./assets/card-labs.svg" alt="Security Labs" width="32%"/></a>
-<a href="https://github.com/0xmhmdnsar"><img src="./assets/card-network.svg" alt="Network Security" width="32%"/></a>
-<a href="https://github.com/0xmhmdnsar"><img src="./assets/card-data.svg" alt="Data Analysis" width="32%"/></a>
-<a href="https://github.com/0xmhmdnsar/Auto-Recon"><img src="./assets/card-tools.svg" alt="Security Tools" width="32%"/></a>
-<a href="https://github.com/0xmhmdnsar"><img src="./assets/card-ctf.svg" alt="CTF Journey" width="32%"/></a>
-<a href="https://github.com/0xmhmdnsar"><img src="./assets/card-iot.svg" alt="IoT Security" width="32%"/></a>
-<a href="https://github.com/0xmhmdnsar/Cryptography"><img src="./assets/card-cyber.svg" alt="Cyber Security" width="32%"/></a>
-<a href="https://mhmdnsar.ethiodeploy.app/"><img src="./assets/card-portfolio.svg" alt="Portfolio" width="32%"/></a>
-
-[**See all repositories →**](https://github.com/0xmhmdnsar?tab=repositories)
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<img src="./assets/heading-contrib.svg" alt="Contribution graph" width="100%"/>
-
-<!-- Regenerated daily by scripts/contribution.py via GitHub Actions -->
-<img src="./assets/contribution.svg" alt="Contribution grid" width="100%"/>
-
-<!-- Contribution snake: generated by the same workflow into the `output` branch.
-     It appears after the workflow runs once. -->
-<img src="https://raw.githubusercontent.com/0xmhmdnsar/0xmhmdnsar/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<img src="./assets/heading-stats.svg" alt="GitHub stats" width="100%"/>
-
-<!-- Regenerated daily by scripts/stats.py via GitHub Actions -->
-<img src="./assets/stats.svg" alt="GitHub stats and top languages" width="100%"/>
-
-<img src="https://streak-stats.demolab.com?user=0xmhmdnsar&theme=tokyonight&hide_border=true&background=050D1A&ring=00FF9C&fire=00FF9C&currStreakLabel=00E5FF" alt="GitHub streak"/>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<img src="./assets/heading-connect.svg" alt="Let's connect" width="100%"/>
-
-<a href="https://github.com/0xmhmdnsar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/0xmhmdnssar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:0xmohamednassar@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://mhmdnsar.ethiodeploy.app/"><img src="https://img.shields.io/badge/Portfolio-00FF9C?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
-
-<img src="./assets/footer.svg" alt="Thanks for visiting" width="100%"/>
-
-</div>
+[Portfolio](https://mhmdnsar.ethiodeploy.app/) · [LinkedIn](https://www.linkedin.com/in/0xmhmdnssar) · [0xmohamednassar@gmail.com](mailto:0xmohamednassar@gmail.com)
