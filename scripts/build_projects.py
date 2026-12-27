@@ -14,7 +14,7 @@ CARDS = [
 def card(filename, title, line1, line2, tag):
     save(filename, f'''<svg xmlns="http://www.w3.org/2000/svg" width="290" height="180" viewBox="0 0 290 180">
 <rect width="290" height="180" rx="18" fill="{PANEL}" stroke="{LINE}"/>
-<rect x="28" y="30" width="34" height="3" rx="2" fill="{ACCENT}"/>
+<circle cx="34" cy="34" r="4.5" fill="#FF5F57"/><circle cx="52" cy="34" r="4.5" fill="#FEBC2E"/><circle cx="70" cy="34" r="4.5" fill="#28C840"/>
 <text x="28" y="76" font-family="{FONT}" font-size="25" font-weight="800" fill="{WHITE}">{esc(title)}</text>
 <text x="28" y="106" font-family="{FONT}" font-size="14.5" fill="{SLATE}">{esc(line1)}</text>
 <text x="28" y="128" font-family="{FONT}" font-size="14.5" fill="{SLATE}">{esc(line2)}</text>

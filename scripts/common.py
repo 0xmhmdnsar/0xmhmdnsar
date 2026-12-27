@@ -17,12 +17,12 @@ PROFILE = {
 }
 
 # Calm palette: deep ink, soft white, slate, a single emerald accent
-INK = "#0B1220"
-PANEL = "#101A2C"
-LINE = "#22314D"
+INK = "#070B12"
+PANEL = "#0C1320"
+LINE = "#1C2A3F"
 WHITE = "#F2F5FA"
 SLATE = "#94A3B8"
-ACCENT = "#10B981"
+ACCENT = "#34D399"
 
 ASSETS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets")
 FONT = "Segoe UI, Inter, Helvetica, Arial, sans-serif"
