@@ -1,8 +1,10 @@
-# Mohamed Nassar
+<div align="center">
+  <img src="./assets/banner.svg" alt="Mohamed Nassar — Cybersecurity Student, Aspiring Penetration Tester" width="100%"/>
+</div>
 
-Cybersecurity student in Egypt, focused on penetration testing and network security.
+<br/>
 
-I study how systems are attacked and defended — currently through network security, advanced cyber security, and IoT coursework — and I build security tooling and write up what I learn from hands-on labs. I'm also developing **AcademyOS**, a white-label educational platform for teachers and academies.
+I'm a cybersecurity student in Egypt. I study how systems are attacked and defended — through network security, advanced cyber security, and IoT coursework — build security tooling, and document what I learn from hands-on labs. I'm also developing **AcademyOS**, a white-label educational platform for teachers and academies.
 
 ### Focus
 
@@ -12,13 +14,13 @@ I study how systems are attacked and defended — currently through network secu
 
 ### Tools
 
-Python · Bash · Linux (Kali) · Burp Suite · Nmap · Wireshark · Metasploit · Git · JavaScript · SQL
+<img src="./assets/stack.svg" alt="Python, Bash, Kali Linux, Burp Suite, Nmap, Wireshark, Metasploit, Git, JavaScript, SQL" width="100%"/>
 
 ### Selected work
 
-- **[Auto-Recon](https://github.com/0xmhmdnsar/Auto-Recon)** — reconnaissance automation for security testing
-- **[Cryptography](https://github.com/0xmhmdnsar/Cryptography)** — cryptography concepts and implementations
-- **[Portfolio](https://mhmdnsar.ethiodeploy.app/)** — projects, background, and contact
+<a href="https://github.com/0xmhmdnsar/Auto-Recon"><img src="./assets/card-auto-recon.svg" alt="Auto-Recon" width="32%"/></a>
+<a href="https://github.com/0xmhmdnsar/Cryptography"><img src="./assets/card-cryptography.svg" alt="Cryptography" width="32%"/></a>
+<a href="https://mhmdnsar.ethiodeploy.app/"><img src="./assets/card-portfolio.svg" alt="Portfolio" width="32%"/></a>
 
 ### Contact
 

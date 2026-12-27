@@ -1,16 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#04101F"/><stop offset=".55" stop-color="#071A30"/><stop offset="1" stop-color="#0B1030"/></linearGradient>
-<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00FF9C"/><stop offset="1" stop-color="#00E5FF"/></linearGradient></defs>
-<rect width="900" height="300" rx="22" fill="url(#g)"/>
-<g stroke="#00E5FF" stroke-opacity=".14"><line x1="0" y1="0" x2="0" y2="300"/><line x1="60" y1="0" x2="60" y2="300"/><line x1="120" y1="0" x2="120" y2="300"/><line x1="180" y1="0" x2="180" y2="300"/><line x1="240" y1="0" x2="240" y2="300"/><line x1="300" y1="0" x2="300" y2="300"/><line x1="360" y1="0" x2="360" y2="300"/><line x1="420" y1="0" x2="420" y2="300"/><line x1="480" y1="0" x2="480" y2="300"/><line x1="540" y1="0" x2="540" y2="300"/><line x1="600" y1="0" x2="600" y2="300"/><line x1="660" y1="0" x2="660" y2="300"/><line x1="720" y1="0" x2="720" y2="300"/><line x1="780" y1="0" x2="780" y2="300"/><line x1="840" y1="0" x2="840" y2="300"/><line x1="900" y1="0" x2="900" y2="300"/><line x1="0" y1="0" x2="900" y2="0"/><line x1="0" y1="60" x2="900" y2="60"/><line x1="0" y1="120" x2="900" y2="120"/><line x1="0" y1="180" x2="900" y2="180"/><line x1="0" y1="240" x2="900" y2="240"/><line x1="0" y1="300" x2="900" y2="300"/></g>
-<g fill="none" stroke="url(#a)" stroke-width="4" stroke-linejoin="round">
-<path d="M770 55 l55 20 v48 c0 52 -24 82 -55 102 c-31 -20 -55 -50 -55 -102 v-48 z"/>
-<path d="M742 138 l20 20 l38 -42" stroke="#00FF9C"/></g>
-<text x="56" y="78" font-family="Consolas,monospace" font-size="17" fill="#00FF9C">$ whoami  ·  @0xmhmdnsar</text>
-<text x="54" y="140" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="900" fill="#E6F1FF">Mohamed Nassar</text>
-<text x="56" y="182" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#00E5FF">Cybersecurity Student · Aspiring Penetration Tester</text>
-<text x="56" y="216" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#8B9BB4">Network Security · Data Analysis · Building AcademyOS</text>
-<rect x="56" y="238" width="330" height="34" rx="17" fill="none" stroke="#00FF9C"/>
-<text x="76" y="260" font-family="Consolas,monospace" font-size="14" fill="#00FF9C">● open to learn · build · break · fix</text>
-<rect x="0" y="292" width="900" height="8" fill="url(#a)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#0E1A2E"/></linearGradient></defs>
+<rect width="900" height="260" rx="20" fill="url(#bg)"/>
+<circle cx="700" cy="52" r="2" fill="#22314D"/><circle cx="700" cy="84" r="2" fill="#22314D"/><circle cx="700" cy="116" r="2" fill="#22314D"/><circle cx="700" cy="148" r="2" fill="#22314D"/><circle cx="700" cy="180" r="2" fill="#22314D"/><circle cx="700" cy="212" r="2" fill="#22314D"/><circle cx="732" cy="52" r="2" fill="#22314D"/><circle cx="732" cy="84" r="2" fill="#22314D"/><circle cx="732" cy="116" r="2" fill="#22314D"/><circle cx="732" cy="148" r="2" fill="#22314D"/><circle cx="732" cy="180" r="2" fill="#22314D"/><circle cx="732" cy="212" r="2" fill="#22314D"/><circle cx="764" cy="52" r="2" fill="#22314D"/><circle cx="764" cy="84" r="2" fill="#22314D"/><circle cx="764" cy="116" r="2" fill="#22314D"/><circle cx="764" cy="148" r="2" fill="#22314D"/><circle cx="764" cy="180" r="2" fill="#22314D"/><circle cx="764" cy="212" r="2" fill="#22314D"/><circle cx="796" cy="52" r="2" fill="#22314D"/><circle cx="796" cy="84" r="2" fill="#22314D"/><circle cx="796" cy="116" r="2" fill="#22314D"/><circle cx="796" cy="148" r="2" fill="#22314D"/><circle cx="796" cy="180" r="2" fill="#22314D"/><circle cx="796" cy="212" r="2" fill="#22314D"/><circle cx="828" cy="52" r="2" fill="#22314D"/><circle cx="828" cy="84" r="2" fill="#22314D"/><circle cx="828" cy="116" r="2" fill="#22314D"/><circle cx="828" cy="148" r="2" fill="#22314D"/><circle cx="828" cy="180" r="2" fill="#22314D"/><circle cx="828" cy="212" r="2" fill="#22314D"/><circle cx="860" cy="52" r="2" fill="#22314D"/><circle cx="860" cy="84" r="2" fill="#22314D"/><circle cx="860" cy="116" r="2" fill="#22314D"/><circle cx="860" cy="148" r="2" fill="#22314D"/><circle cx="860" cy="180" r="2" fill="#22314D"/><circle cx="860" cy="212" r="2" fill="#22314D"/>
+<g fill="none" stroke="#10B981" stroke-width="2.5" stroke-linejoin="round" opacity=".9">
+<path d="M780 84 l30 11 v27 c0 29 -13 46 -30 57 c-17 -11 -30 -28 -30 -57 v-27 z"/>
+<path d="M766 131 l10 10 l19 -21"/></g>
+<text x="64" y="82" font-family="Consolas, 'SF Mono', monospace" font-size="14" letter-spacing="3" fill="#10B981">@0xmhmdnsar</text>
+<text x="62" y="140" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#F2F5FA">Mohamed Nassar</text>
+<rect x="64" y="162" width="56" height="3" rx="2" fill="#10B981"/>
+<text x="64" y="198" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="19" fill="#94A3B8">Cybersecurity Student · Aspiring Penetration Tester</text>
+</svg>
