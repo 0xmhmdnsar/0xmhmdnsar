@@ -4,13 +4,13 @@
 
 <br/>
 
-I'm a cybersecurity student in Egypt. I study how systems are attacked and defended — through network security, advanced cyber security, and IoT coursework — build security tooling, and document what I learn from hands-on labs. I'm also developing **AcademyOS**, a white-label educational platform for teachers and academies.
+I'm a cybersecurity student. I study how systems are attacked and defended — through network security, advanced cyber security, and IoT coursework — build security tooling, and document what I learn from hands-on labs. .
 
 ### Focus
 
 - Web and network penetration testing
 - Network security and defense
-- Python automation for reconnaissance and reporting
+- Python automation
 
 ### Tools
 
