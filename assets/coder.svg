@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#04101F"/><stop offset="1" stop-color="#0B1030"/></linearGradient></defs>
+<rect width="900" height="420" rx="20" fill="url(#sky)"/>
+<circle cx="70" cy="60" r="2" fill="#E6F1FF" opacity=".7"/><circle cx="180" cy="40" r="1.6" fill="#E6F1FF" opacity=".7"/><circle cx="760" cy="52" r="2" fill="#E6F1FF" opacity=".7"/><circle cx="830" cy="110" r="1.6" fill="#E6F1FF" opacity=".7"/><circle cx="690" cy="36" r="1.4" fill="#E6F1FF" opacity=".7"/><circle cx="40" cy="150" r="1.5" fill="#E6F1FF" opacity=".7"/><circle cx="855" cy="200" r="1.8" fill="#E6F1FF" opacity=".7"/>
+<circle cx="812" cy="66" r="26" fill="#F5E9B8"/><circle cx="800" cy="58" r="22" fill="#071A30"/>
+<!-- monitor -->
+<rect x="90" y="60" width="560" height="300" rx="16" fill="#0A1628" stroke="#00E5FF" stroke-opacity=".5" stroke-width="2"/>
+<rect x="90" y="60" width="560" height="38" rx="16" fill="#0D1E36"/>
+<circle cx="118" cy="79" r="7" fill="#FF5F57"/><circle cx="144" cy="79" r="7" fill="#FEBC2E"/><circle cx="170" cy="79" r="7" fill="#28C840"/>
+<text x="370" y="85" text-anchor="middle" font-family="Consolas,monospace" font-size="14" fill="#8B9BB4">kali@lab: ~/pentest</text>
+<text x="120" y="118" font-family="Consolas,monospace" font-size="16.5" fill="#00FF9C">$ nmap -sV target.lab</text><text x="120" y="148" font-family="Consolas,monospace" font-size="16.5" fill="#8B9BB4">22/tcp  open  ssh</text><text x="120" y="178" font-family="Consolas,monospace" font-size="16.5" fill="#8B9BB4">80/tcp  open  http</text><text x="120" y="208" font-family="Consolas,monospace" font-size="16.5" fill="#8B9BB4">443/tcp open  https</text><text x="120" y="238" font-family="Consolas,monospace" font-size="16.5" fill="#8B9BB4"></text><text x="120" y="268" font-family="Consolas,monospace" font-size="16.5" fill="#00E5FF">$ python3 recon.py --target target.lab</text><text x="120" y="298" font-family="Consolas,monospace" font-size="16.5" fill="#00FF9C">[+] attack surface mapped</text><text x="120" y="328" font-family="Consolas,monospace" font-size="16.5" fill="#00FF9C">[+] findings documented → report.md</text>
+<rect x="120" y="338" width="11" height="18" fill="#00FF9C"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+<path d="M340 360 h60 l10 34 h-80 z" fill="#0D1E36"/>
+<!-- shield badge -->
+<g fill="none" stroke="#00FF9C" stroke-width="4" stroke-linejoin="round">
+<path d="M745 170 l48 17 v42 c0 45 -21 71 -48 89 c-27 -18 -48 -44 -48 -89 v-42 z"/>
+<path d="M720 242 l18 18 l34 -38"/></g>
+<text x="745" y="352" text-anchor="middle" font-family="Consolas,monospace" font-size="14" fill="#8B9BB4">secure by learning</text>
+<!-- desk -->
+<rect x="40" y="394" width="820" height="8" rx="4" fill="#8B5CF6" opacity=".65"/>
+</svg>
