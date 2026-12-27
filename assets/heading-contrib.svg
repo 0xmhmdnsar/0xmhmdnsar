@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70">
-<rect width="900" height="70" rx="14" fill="#050D1A"/>
-<rect x="0" y="0" width="6" height="70" rx="3" fill="#00FF9C"/>
-<text x="34" y="38" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="800" fill="#E6F1FF">Contribution Graph</text>
-<text x="34" y="58" font-family="Consolas,monospace" font-size="13" fill="#8B9BB4">// every commit counts</text>
-<circle cx="852" cy="35" r="7" fill="#00FF9C"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
-</svg>

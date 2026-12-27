@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="290" height="190" viewBox="0 0 290 190">
-<rect width="290" height="190" rx="18" fill="#0A1628" stroke="#8B5CF6" stroke-opacity=".55"/>
-<rect width="290" height="7" fill="#8B5CF6"/>
-<text x="24" y="52" font-family="Segoe UI,Arial" font-size="24" font-weight="900" fill="#E6F1FF">Network Security</text>
-<text x="24" y="80" font-family="Segoe UI,Arial" font-size="14" font-weight="700" fill="#8B5CF6">CSE 371 study &amp; projects</text>
-<text x="24" y="116" font-family="Segoe UI,Arial" font-size="13.5" fill="#8B9BB4">Firewalls · segmentation · defense</text>
-<text x="24" y="138" font-family="Segoe UI,Arial" font-size="13.5" fill="#8B9BB4">recon detection &amp; prevention</text>
-<text x="24" y="168" font-family="Consolas,monospace" font-size="13" fill="#00FF9C">view project →</text></svg>
